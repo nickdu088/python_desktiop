@@ -27,7 +27,7 @@ Supports:
 
 ## 📸 Demo Screenshot
 
-![screenshot](https://via.placeholder.com/800x450?text=Live+Stream+Preview)
+![screenshot](https://github.com/nickdu088/python_desktop/blob/main/screenshot.png)
 
 ---
 
